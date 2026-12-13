@@ -14,6 +14,8 @@ body {
     background-color: rgb(0, 0, 0);
     color: rgb(255, 255, 255);
 
+    overflow-wrap: break-word;
+
     animation-name: siteEnter;
     animation-timing-function: linear;
     animation-duration: 2s;
@@ -45,6 +47,7 @@ hr {
     background-size: cover;
     background-position: center;
     height: 800px;
+    width: 100%;
     display: flex;
     mask-image: linear-gradient(to bottom, black 20%, transparent 100%);
     align-items: top;
@@ -65,6 +68,7 @@ hr {
     background-color: transparent;
 
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: 180px;
     padding: 2rem 0;
@@ -108,7 +112,7 @@ hr {
 
 #Detailsforaboutme {
     text-align: right;
-    white-space: nowrap;
+    white-space: wrap;
 }
 
 #IdkJustGoBackToTheTop {
@@ -256,6 +260,8 @@ hr {
     color: rgb(255, 255, 255);
 
     cursor: pointer;
+
+    white-space: nowrap;
 
     transition-property: all;
     transition-duration: 0.3s;
