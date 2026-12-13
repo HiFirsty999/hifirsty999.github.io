@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>firsty.is-a.dev - Accounts</title>
+    <link rel="stylesheet" href="styles/mainstyle.css">
+    <link rel="icon" type="image/jpeg" href="images/catpic.jpeg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav id="FullDetails">
+        <a href="/" class="FullDetailsLinks">Main Page</a>
+        <a href="contact-me.html" class="FullDetailsLinks">Contact Me</a>
+    </nav>
+    <br>
+    <br>
+    <hr>
+    <br>
+    <h1 class="Titles">Accounts</h1>
+    <br>
+    <hr>
+    <br>
+    <br>
+    
+    <div class="AccDetails">
+        <a href="https://github.com/HiFirsty999" target="_blank"><button class="Button" id="ToGithub">Github</button></a>
+        <br>
+        <br>
+        <label>Details:</label>
+        <br>
+        <br>
+        <img src="images/GithubProfilePicture_1.png" class="AccImage" id="GithubPPimg">
+        <label>Username: HiFirsty999</label>
+    </div>
+    <br>
+    <br>
+    <abbr>--</abbr>
+    <br>
+    <br>
+    
+    <div class="AccDetails">
+        <a href="https://www.youtube.com/@Firsty_TheProgrammer" target="_blank"><button class="Button" id="ToYoutube">Youtube</button></a>
+        <br>
+        <br>
+        <label>Details:</label>
+        <br>
+        <br>
+        <img src="images/YoutubeProfilePicture_1.png" class="AccImage" id="YoutubePPimg">
+        <label>Username: Firsty_TheProgrammer</label>
+    </div>
+    <br>
+    <br>
+    <abbr>--</abbr>
+    <br>
+    <br>
+    
+    <div class="AccDetails">
+        <a href="https://www.tiktok.com/@hifirsty999.github.io" target="_blank"><button class="Button" id="ToTiktok">TikTok</button></a>
+        <br>
+        <br>
+        <label>Details:</label>
+        <br>
+        <br>
+        <img src="images/TiktokProfilePicture_1.png" class="AccImage" id="TiktokPPimg">
+        <label>Username: hifirsty999.github.io</label>
+    </div>
+    <br>
+    <br>
+    <abbr>--</abbr>
+    <br>
+    <br>
+    
+    <div class="AccDetails">
+        <a href="https://www.chess.com/member/hello_firsty" target="_blank"><button class="Button" id="ToChess">Chess.com</button></a>
+        <br>
+        <br>
+        <label>Details:</label>
+        <br>
+        <br>
+        <img src="images/ChesscomProfilePicture_1.png" class="AccImage" id="ChesscomPPimg">
+        <label>Username: Hello_Firsty</label>
+    </div>
+    <br>
+    <br>
+    <abbr>--</abbr>
+    <br>
+    <br>
+    <div class="AccDetails">
+        <p><span style="color: lightgray;">Discord Username: hi_firsty</span></p>
+    </div>
+    <br>
+    <br>
+    <abbr>--</abbr>
+    <br>
+    <br>
+    <div class="AccDetails">
+        <p><span style="color: lightgray;">LINE:</span></p>
+        <img src="images/MYLINE_1.png" class="Image">
+    </div>
+</body>
+</html>

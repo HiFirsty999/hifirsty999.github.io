@@ -1,0 +1,1 @@
+alert("I don't recommend entering this website on your phone but if you want it's ok")

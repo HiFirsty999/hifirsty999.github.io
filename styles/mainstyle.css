@@ -1,5 +1,16 @@
+html {
+    scroll-behavior: smooth;
+    scroll-padding: 12em;
+}
+
 body {
-    font-family: monospace;
+    /*ALRIGHT, so this for my website's font so I won't forget*/
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    /*Rough rough*/
+
     background-color: rgb(0, 0, 0);
     color: rgb(255, 255, 255);
 
@@ -9,218 +20,314 @@ body {
     animation-fill-mode: forwards;
 }
 
-.Image {
-    border: 0.3vh, solid, rgb(0, 0, 0);
-    border-radius: 0.5vh;
-    height: 30vh;
-    width: 30vh;
-
-    transition-property: all;
-    transition-duration: 1s;
-    transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, transparent, rgba(220, 20, 60, 0.5), transparent);
 }
 
-.Image:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 5vh rgb(255, 255, 255);
-}
-
-.AccImage {
-    border: 0.3vh, solid, rgb(0, 0, 0);
-    border-radius: 50%;
-    height: 6vh;
-    width: 6vh;
-
-    transition-property: all;
-    transition-duration: 1s;
-    transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
-}
-
-.AccDetails {
-    transition-property: all;
-    transition-duration: 1s;
-    transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
-}
-
-.AccDetails:hover {
-    background-color: rgb(0, 0, 75);
-    box-shadow: 0 0 5vh rgb(0, 0, 100);
-}
-
-.Titles {
+#AboutMe {
+    display: flex;
     text-align: center;
-    text-decoration: underline;
+    justify-content: space-between;
+}
+
+#Catpicforaboutme {
+    border-radius: 5px;
+    mask-image: linear-gradient(to right, rgb(10, 10, 12) 50%, transparent 100%);
+
+    height: 25rem;
+    width: 25rem;
+}
+
+#Forbackground1 {
+    background-image: url("/images/catpic_1.3.jpeg");
+    background-size: cover;
+    background-position: center;
+    height: 800px;
+    display: flex;
+    mask-image: linear-gradient(to bottom, black 20%, transparent 100%);
+    align-items: top;
+    justify-content: center;
 }
 
 /*
-.ThumbnailImage {
-    border: 0.3vh, solid, rgb(0, 0, 0);
-    height: 15vh;
-    width: 30vh;
-
-    transition-property: all;
-    transition-duration: 1s;
-    transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
-}
-
-.ThumbnailImage:hover {
-    background-color: rgb(255, 255, 255);
-    transform: scaleX(1.05) scaleY(1.05); 
-    box-shadow: 0 0 5vh rgb(150, 150, 150);
-}
-
-.ThumbnailImage:active {
-    background-color: transparent;
-    transform: scaleX(1) scaleY(1); 
-    box-shadow: none;
-}
-*/
-
-#Details {
-    text-align: center;
-}
+#Partners {
+    display: flex;
+    justify-content: center;
+}*/
 
 #FullDetails {
-    border: 0.3vh solid rgb(255, 255, 255);
-    border-radius: 1vh;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 67;
+    background-color: transparent;
+
     display: flex;
-    padding-top: 2vh;
-    height: 4vh;
-    gap: 5vh;
-    justify-items: center;
     justify-content: center;
+    gap: 180px;
+    padding: 2rem 0;
+
+    box-shadow: none;
+
+    container-type: scroll-state;
+    container-name: whenhittop;
 }
 
-#RecentStuffs {
-    padding-top: 5vh;
+#FullDetails::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.8);
+    opacity: 0;
+
+    transition-property: all;
+    transition-duration: 0.3s;
+    transition-timing-function: cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+#DiscordServerDIV {
+    display: flex;
     justify-content: center;
-    justify-items: center;
+
+    gap: 1em;
+}
+
+#IdkWhatToName {
+    display: flex;
+    background-color: rgb(255, 255, 255, 0.8);
+    color: rgb(0, 0, 0);
+
     text-align: center;
+
+    padding: 0.0005rem 0;
+}
+
+#Detailsforaboutme {
+    text-align: right;
+    white-space: nowrap;
+}
+
+#IdkJustGoBackToTheTop {
+    text-align: center;
+}
+
+#SectionSendEmail {
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
 }
 
 #Email {
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 4px;
+
+    color: rgb(255, 255, 255);
+    background-color: rgb(20, 20, 20);
+
+    height: 3vh;
+    width: 20vw;
+
     transition-property: all;
-    transition-duration: 1s;
-    transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1); 
+    transition-duration: 0.3s;
+    transition-timing-function: cubic-bezier(0.645, 0.045, 0.355, 1);
+
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
 }
 
-a{
-    font-family: monospace;
-    display: inline-block;
+#Email:hover {
+    border-color: rgb(200, 15, 45);
+
+    box-shadow: 0px 0px 10px rgb(200, 15, 45);
+}
+
+#Email:focus {
+    border-color: rgb(255, 255, 255);
+}
+
+#Message {
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 4px;
+
     color: rgb(255, 255, 255);
-    text-decoration: none;
+    background-color: rgb(20, 20, 20);
+
+    height: 15vh;
+    width: 20vw;
+
+    transition-property: all;
+    transition-duration: 0.3s;
+    transition-timing-function: cubic-bezier(0.645, 0.045, 0.355, 1);
+
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+#Message:hover {
+    border-color: rgb(200, 15, 45);
+
+    box-shadow: 0px 0px 10px rgb(200, 15, 45);
+}
+
+#Message:focus {
+    border-color: rgb(255, 255, 255);
+}
+
+#EmailButtonSend {
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 4px;
+
+    width: 20.5vw;
+
+    color: rgb(255, 255, 255);
+    background-color: rgb(20, 20, 20);
+
     cursor: pointer;
 
-    text-wrap: balance;
-    white-space: pre-wrap;
-
     transition-property: all;
-    transition-duration: 1s;
-    transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+    transition-duration: 0.3s;
+    transition-timing-function: cubic-bezier(0.645, 0.045, 0.355, 1);
+
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
 }
 
-a:hover {
-    color: rgb(0, 200, 100);
+#EmailButtonSend:hover {
+    border-color: rgb(200, 15, 45);
+
+    box-shadow: 0px 0px 10px rgb(200, 15, 45);
+}
+
+#EmailButtonSend:active {
+    border-color: rgb(255, 255, 255);
+}
+
+#IdkMaybeLeft {
+    text-align: left;
+}
+
+#IdkMaybeRight {
+    text-align: left;
+}
+
+#Catpicsendemail {
+    border-radius: 5px;
+    mask-image: linear-gradient(to left, black 50%, transparent 100%);
+
+    height: 25rem;
+    width: 25rem;
+}
+
+.Top {
+    display: none;
+}
+
+.PicsForTexts {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+}
+
+.Headers {
+    text-align: center;
+
+    text-decoration-line: underline;
+    text-decoration-color: rgb(220, 20, 60);
+    text-decoration-style: wavy;
+    text-decoration-thickness: 2px;
+}
+
+.HeadersSemi {
+    text-align: center;
+}
+
+.FullDetailsLinks {
+    text-decoration-color: transparent;
+    color: rgb(255, 255, 255);
+
+    cursor: pointer;
+
+    transition-property: all;
+    transition-duration: 0.3s;
+    transition-timing-function: cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.FullDetailsLinks:hover {
     text-decoration: underline;
-    transform: scaleX(1.05) scaleY(1.05);
+    text-decoration-thickness: 0.25vh;
+
+    color: rgb(220, 20, 60);
 }
 
-a:active {
-    color: rgb(0, 100, 255);
+.FullDetailsLinks:active {
     text-decoration: none;
-    transform: scaleX(1) scaleY(1);
 }
 
-input {
-    border-radius: 0.5vh;
+.ForRegularLinks {
+    text-decoration-color: transparent;
+    color: rgb(255, 200, 200);
+    cursor: pointer;
 
     transition-property: all;
-    transition-duration: 1s;
-    transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+    transition-duration: 0.3s;
+    transition-timing-function: cubic-bezier(0.645, 0.045, 0.355, 1);
 }
 
-input:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 2vh rgb(255, 255, 255)
+.ForRegularLinks:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 0.25vh;
+
+    color: rgb(220, 20, 60);
 }
 
-input:focus {
-    transform: scale(1);
+.ForRegularLinks:active {
+    text-decoration: none;
 }
 
-textarea {
-    border-radius: 0.5vh;
-    height: 30vh;
-    width: 25vh;
-
-    transition-property: all;
-    transition-duration: 1s;
-    transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1); 
-}
-
-textarea:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 2vh rgb(255, 255, 255);
-}
-
-textarea:focus {
-    transform: scaleX(1) scaleY(1);
+.Buttons {
+    height: 3vh;
+    width: 7vw;
 }
 
 /*
-summary {
+.PartnersImg {
+    height: 180px;
+    width: 180px;
+    border-radius: 20px;
+
     cursor: pointer;
 
     transition-property: all;
-    transition-duration: 1s;
-    transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+    transition-duration: 0.5s;
+    transition-timing-function: cubic-bezier(0.645, 0.045, 0.355, 1);
 }
 
-summary:hover {
-    color: rgb(0, 255, 100);
-    text-decoration: underline;
-    transform: scale(1.05);
-    text-shadow: 0.5vh 0.25vh 0.25vh rgb(0, 150, 50);
-}
-
-summary:active {
-    color: rgb(0, 100, 255);
-    text-decoration: line-through;
-    transform: scale(1);
-    text-shadow: none;
+.PartnersImg:hover {
+    transform: scaleX(1.01) scaleY(1.01);
+    box-shadow: 0 0 3vh rgb(0, 125, 200);
 }
 */
 
-button {
-    font-family: monospace;
-    border: 0.3vh, solid, rgb(0, 0, 0);
-    border-radius: 0.5vh;
-    height: 5vh;
-    width: 15vh;
-    background-color: rgb(0, 0, 100);
-    color: rgb(255, 255, 255);
-    cursor: pointer;
+@container whenhittop scroll-state(stuck: top) {
+    #FullDetails::before {
+        background-color: rgba(255, 255, 255, 0.8);
+        box-shadow: 0px 0px 15px rgb(255, 255, 255);
+        opacity: 1;
+    }
 
-    text-wrap: balance;
-    white-space: pre-wrap;
-
-    transition-property: all;
-    transition-duration: 1s;
-    transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
-}
-
-button:hover {
-    background-color: rgb(255, 255, 255);
-    color: rgb(0, 0, 0);
-    transform: scaleX(1.05) scaleY(1.05); 
-    box-shadow: 0 0 5vh rgb(150, 150, 150);
-}
-
-button:active {
-    background-color: rgb(0, 200, 100);
-    color: rgb(0, 0, 0);
-    transform: scaleX(1) scaleY(1);
-    box-shadow: 0 0 5vh rgb(0, 200, 100);
+    .FullDetailsLinks {
+      color: rgb(0, 0, 0);
+    }
 }
 
 @keyframes siteEnter {
@@ -229,6 +336,13 @@ button:active {
     }
 
     to {
-        background-color: rgb(0, 0, 50);
+        background-color: rgb(20, 10, 10);
     }
 }
+
+/*
+@media (max-width: 780px) {
+    body {
+        zoom: 0.1;
+    }
+}*/

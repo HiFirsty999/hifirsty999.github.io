@@ -4,48 +4,48 @@
 <head>
     <meta charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles/mainstyle.css">
-    <link rel="icon" type="image/png" href="images/Placeholder.png">
+    <link rel="icon" type="image/jpeg" href="images/catpic.jpeg">
     <title>firsty.is-a.dev - Contact Me</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Rubik:ital,wght@0,300..900;1,300..900&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
 </head>
 <body>
-    <a href="/"><button class="Button" id="ToMainPage">To main page</button></a>
-    <br>
-    <br>
+    <div id="IdkWhatToName">
+        <h2>~ Firsty's official website | Thank you</h2>
+    </div>
+
+    <nav id="FullDetails">
+        <a href="accounts.html" class="FullDetailsLinks">Accounts</a>
+        <a href="/" class="FullDetailsLinks">Main Page</a>
+    </nav>
+
+    <h1 class="Headers">Contact Me</h1>
+
     <hr>
-    <br>
-    <h1 class="Titles"><u>Contact Me</u></h1>
-    <br>
-    <hr>
-    <br>
-    <br>
-    <br>
-    <form action="https://formspree.io/f/mgonvezk" method="post">
-        <label>Enter your email: <input type="email" placeholder="Email (Required)" id="Email" name="Email"></label>
-        <br>
-        <br>
-        <label>Enter your message:</label>
-        <br>
-        <br>
-        <textarea placeholder="Message (Required)" id="Message" name="Message" required></textarea>
-        <br>
-        <br>
-        <button type="submit" id="EmailButtonSend" class="Button">Send an email</button>
-    </form>
-    <br>
-    <br>
-    <hr>
-    <br>
-    <br>
-    <p>- For more features, <a href="mailto:firsty.ph@gmail.com" target="_blank">[Continue with Google].</a></p>
-    <br>
-    <p style="opacity: 0.5; text-align: center;">(Scroll down for more)</p>
-    <br>
-    <hr>
-    <br>
-    <br>
-    <footer>
-        <p style="text-align: center;">ⓘ Sponsored by <a href="https://formspree.io" target="_blank">[Formspree.io]</a></p>
-    </footer>
-    <script src="scripts/email-send.js"></script>
+
+    <section id="SectionSendEmail" style="padding-top: 5rem;">
+        <form action="https://formspree.io/f/mgonvezk" method="post" id="IdkMaybeLeft">
+            <input type="email" placeholder="Email (Required)" id="Email" name="Email" required>
+            <br>
+            <br>
+            <textarea placeholder="Message (Required)" id="Message" name="Message" required></textarea>
+            <br>
+            <br>
+            <button type="submit" id="EmailButtonSend" class="Buttons">Send THIS email</button>
+        </form>
+
+        <h1>&rarr;</h1>
+
+        <div id="IdkMaybeRight">
+            <h2 id="IdkMaybeRightH2" style="text-align: left;">Or...</h2>
+            <p>&darr; Click the link below if you can &darr;</p>
+
+            <a class="ForRegularLinks" href="mailto:firsty.ph@gmail.com">&gt; firsty.ph@gmail.com</a>
+        </div>
+
+        <img src="images/catpic_1.5.jpeg" id="Catpicsendemail">
+    </section>
 </body>
 </html>

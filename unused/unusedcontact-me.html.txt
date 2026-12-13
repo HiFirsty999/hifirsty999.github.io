@@ -1,0 +1,37 @@
+<br>
+    <br>
+    <hr>
+    <br>
+    <h1 class="Titles"><u>Contact Me</u></h1>
+    <br>
+    <hr>
+    <br>
+    <br>
+    <br>
+    <form action="https://formspree.io/f/mgonvezk" method="post">
+        <label>Enter your email: <input type="email" placeholder="Email (Required)" id="Email" name="Email"></label>
+        <br>
+        <br>
+        <label>Enter your message:</label>
+        <br>
+        <br>
+        <textarea placeholder="Message (Required)" id="Message" name="Message" required></textarea>
+        <br>
+        <br>
+        <button type="submit" id="EmailButtonSend" class="Button">Send an email</button>
+    </form>
+    <br>
+    <br>
+    <hr>
+    <br>
+    <br>
+    <p>- For more features, <a href="mailto:firsty.ph@gmail.com" target="_blank">[Continue with Google].</a></p>
+    <br>
+    <p style="opacity: 0.5; text-align: center;">(Scroll down for more)</p>
+    <br>
+    <hr>
+    <br>
+    <br>
+    <footer>
+        <p style="text-align: center;">ⓘ Sponsored by <a href="https://formspree.io" target="_blank">[Formspree.io]</a></p>
+    </footer>
