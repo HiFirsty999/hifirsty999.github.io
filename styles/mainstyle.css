@@ -346,9 +346,8 @@ hr {
     }
 }
 
-/*
 @media (max-width: 780px) {
     body {
-        zoom: 0.1;
+        zoom: 0.65;
     }
-}*/
+}
