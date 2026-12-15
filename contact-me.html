@@ -3,6 +3,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Firsty!">
     <link rel="stylesheet" href="styles/mainstyle.css">
     <link rel="icon" type="image/jpeg" href="images/catpic.jpeg">
     <title>firsty.is-a.dev - Contact Me</title>
@@ -25,27 +26,35 @@
 
     <hr>
 
-    <section id="SectionSendEmail" style="padding-top: 5rem;">
-        <form action="https://formspree.io/f/mgonvezk" method="post" id="IdkMaybeLeft">
-            <input type="email" placeholder="Email (Required)" id="Email" name="Email" required>
-            <br>
-            <br>
-            <textarea placeholder="Message (Required)" id="Message" name="Message" required></textarea>
-            <br>
-            <br>
-            <button type="submit" id="EmailButtonSend" class="Buttons">Send THIS email</button>
-        </form>
+    <section id="GrandSectionSendEmail" style="padding-top: 5rem;">
+        <p id="IdkWhatIsThisButSendEmailH2">&darr;Use this if you have no default email app&darr;</p>
 
-        <h1>&rarr;</h1>
+        <section id="SectionSendEmail">
+            <form action="https://formspree.io/f/mgonvezk" method="post" id="IdkMaybeLeft">
+                <input type="email" placeholder="Email (Required)" id="Email" name="Email" required>
+                <br>
+                <br>
+                <textarea placeholder="Message (Required)" id="Message" name="Message" required></textarea>
+                <br>
+                <br>
+                <button type="submit" id="EmailButtonSend" class="Buttons">Send THIS email</button>
+            </form>
 
-        <div id="IdkMaybeRight">
-            <h2 id="IdkMaybeRightH2" style="text-align: left;">Or...</h2>
-            <p>&darr; Click the link below if you can &darr;</p>
+            <div>
+                <h2>Or...</h2>
+                <h2>&rarr;</h2>
+            </div>
 
-            <a class="ForRegularLinks" href="mailto:firsty.ph@gmail.com">&gt; firsty.ph@gmail.com</a>
-        </div>
+            <div id="IdkMaybeRight">
+                <p>&darr; Click the link below if you can &darr;</p>
 
-        <img src="images/catpic_1.5.jpeg" id="Catpicsendemail">
+                <a class="ForRegularLinks" href="mailto:firsty.ph@gmail.com">&gt; firsty.ph@gmail.com</a>
+            </div>
+
+            <img src="images/catpic_1.5.jpeg" id="Catpicsendemail">
+        </section>
     </section>
+
+    <script src="scripts/email-send.js"></script>
 </body>
 </html>
