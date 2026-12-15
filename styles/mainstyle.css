@@ -40,6 +40,10 @@ hr {
 
     height: 25rem;
     width: 25rem;
+
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center;
 }
 
 #Forbackground1 {
@@ -70,7 +74,7 @@ hr {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 180px;
+    gap: 15rem;
     padding: 2rem 0;
 
     box-shadow: none;
@@ -132,8 +136,8 @@ hr {
     color: rgb(255, 255, 255);
     background-color: rgb(20, 20, 20);
 
-    height: 3vh;
-    width: 20vw;
+    height: 2rem;
+    width: 20rem;
 
     transition-property: all;
     transition-duration: 0.3s;
@@ -162,8 +166,8 @@ hr {
     color: rgb(255, 255, 255);
     background-color: rgb(20, 20, 20);
 
-    height: 15vh;
-    width: 20vw;
+    height: 15rem;
+    width: 20rem;
 
     transition-property: all;
     transition-duration: 0.3s;
@@ -189,7 +193,7 @@ hr {
     border: 2px solid rgb(255, 255, 255);
     border-radius: 4px;
 
-    width: 20.5vw;
+    width: 20.5rem;
 
     color: rgb(255, 255, 255);
     background-color: rgb(20, 20, 20);
