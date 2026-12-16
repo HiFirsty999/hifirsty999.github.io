@@ -26,33 +26,30 @@
 
     <hr>
 
-    <section id="GrandSectionSendEmail" style="padding-top: 5rem;">
-        <p id="IdkWhatIsThisButSendEmailH2">&darr;Use this if you have no default email app&darr;</p>
+    <section id="SectionSendEmail" style="padding-top: 5rem;">
+        <form action="https://formspree.io/f/mgonvezk" method="post" id="IdkMaybeLeft">
+            <p id="IdkWhatIsThisButSendEmailH2">&darr;Use this if you have no default email app&darr;</p>
+            <input type="email" placeholder="Email (Required)" id="Email" name="Email" required>
+            <br>
+            <br>
+            <textarea placeholder="Message (Required)" id="Message" name="Message" required></textarea>
+            <br>
+            <br>
+            <button type="submit" id="EmailButtonSend" class="Buttons">Send THIS email</button>
+        </form>
 
-        <section id="SectionSendEmail">
-            <form action="https://formspree.io/f/mgonvezk" method="post" id="IdkMaybeLeft">
-                <input type="email" placeholder="Email (Required)" id="Email" name="Email" required>
-                <br>
-                <br>
-                <textarea placeholder="Message (Required)" id="Message" name="Message" required></textarea>
-                <br>
-                <br>
-                <button type="submit" id="EmailButtonSend" class="Buttons">Send THIS email</button>
-            </form>
+        <div>
+            <h2>Or...</h2>
+            <h2>&rarr;</h2>
+        </div>
 
-            <div>
-                <h2>Or...</h2>
-                <h2>&rarr;</h2>
-            </div>
+        <div id="IdkMaybeRight">
+            <p>&darr; Click the link below if you can &darr;</p>
 
-            <div id="IdkMaybeRight">
-                <p>&darr; Click the link below if you can &darr;</p>
+            <a class="ForRegularLinks" href="mailto:firsty.ph@gmail.com">&gt; firsty.ph@gmail.com</a>
+        </div>
 
-                <a class="ForRegularLinks" href="mailto:firsty.ph@gmail.com">&gt; firsty.ph@gmail.com</a>
-            </div>
-
-            <img src="images/catpic_1.5.jpeg" id="Catpicsendemail">
-        </section>
+        <img src="images/catpic_1.5.jpeg" id="Catpicsendemail">
     </section>
 
     <script src="scripts/email-send.js"></script>
