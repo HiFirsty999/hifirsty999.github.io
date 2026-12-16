@@ -242,9 +242,33 @@ hr {
 }
 
 .PicsForTexts {
-    height: 40px;
-    width: 40px;
+    height: 3rem;
+    width: 3rem;
+
     border-radius: 50%;
+
+    aspect-ratio: 1/1;
+}
+
+.PicsForTextsAndLinks {
+    height: 3rem;
+    width: 3rem;
+
+    border-radius: 50%;
+
+    cursor: pointer;
+
+    box-shadow: 0px 0px 0px rgb(220, 100, 100);
+
+    transition-property: all;
+    transition-duration: 0.3s;
+    transition-timing-function: cubic-bezier(0.645, 0.045, 0.355, 1);
+    
+    aspect-ratio: 1/1;
+}
+
+.PicsForTextsAndLinks:hover {
+    box-shadow: 0px 0px 10px rgb(220, 100, 100);
 }
 
 .Headers {
@@ -385,6 +409,6 @@ hr {
 
 @media (max-width: 780px) {
     body {
-        zoom: 0.325;
+        zoom: 3.25;
     }
 }
