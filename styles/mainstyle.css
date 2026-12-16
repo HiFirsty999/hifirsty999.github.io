@@ -50,7 +50,7 @@ hr {
     width: 100%;
     display: flex;
     mask-image: linear-gradient(to bottom, black 20%, transparent 100%);
-    align-items: top;
+    align-items: flex-start;
     justify-content: center;
 }
 
@@ -409,6 +409,6 @@ hr {
 
 @media (max-width: 780px) {
     body {
-        zoom: 3.25;
+        zoom: 0.35;
     }
 }
